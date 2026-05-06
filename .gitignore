@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Article assets — ship with the WordPress post, not the repo
+article.html
+featured.png
+screenshots/
+data/
+corpus/
+INSTANCE.md
+DEPLOY.md
+OUTLINE.md
